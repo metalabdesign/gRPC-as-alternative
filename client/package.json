@@ -11,12 +11,12 @@
     "proto:types": "npm run proto:coffee"
   },
   "dependencies": {
-    "next": "15.0.1",
+    "next": "16.5.0",
     "react": "19.0.0-rc-69d4b800-20241021",
     "react-dom": "19.0.0-rc-69d4b800-20241021"
   },
   "devDependencies": {
-    "@grpc/grpc-js": "^1.12.2",
+    "@grpc/grpc-js": "^1.13.6",
     "@grpc/proto-loader": "^0.7.13",
     "@types/node": "^20",
     "@types/react": "^18",
